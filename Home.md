@@ -1,1 +1,1 @@
-Welcome to the 1131-group12-finalproject-deeplearning wiki!
+Welcome to the Group 12 wiki!
